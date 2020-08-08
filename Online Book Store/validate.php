@@ -41,7 +41,7 @@ if ($ok === true) {
         }
     }
     else {
-        echo "<p> Sorry Something went wrong</p>";
+        header('location:error.html');
     }
 }
 $stmt->closeCursor();
